@@ -1,6 +1,9 @@
 {
   "doi": "10.5281/zenodo.24498082",
-  "reading": {},
+  "reading": {
+    "en": "https://papers.trureturing.org/10.5281-zenodo.24498081-extending-meddaugh-and-stephens-examples-to-every-finite-neighborhood/en/",
+    "zh": "https://papers.trureturing.org/10.5281-zenodo.24498081-extending-meddaugh-and-stephens-examples-to-every-finite-neighborhood/zh/"
+  },
   "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.24498081-extending-meddaugh-and-stephens-examples-to-every-finite-neighborhood",
   "schema": "mathesis.materials.v1",
   "site_url": "https://papers.trureturing.org/10.5281-zenodo.24498081-extending-meddaugh-and-stephens-examples-to-every-finite-neighborhood/",
